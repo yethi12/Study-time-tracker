@@ -1,0 +1,6 @@
+{
+  "name": "Daily Study & Habit Efficiency Tracker",
+  "description": "Track daily study hours against target goals, weekly adherence percentage, overall efficiency rating badge, and daily 10-minute meditation checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
